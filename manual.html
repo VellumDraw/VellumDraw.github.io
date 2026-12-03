@@ -238,7 +238,8 @@
 
     <h2 id="assistant">Assistant</h2>
     <p>Open the Assistant with the violet tab on the right edge, or Ctrl+L. Type what you want
-      drawn or changed and press Enter; paste a picture with Ctrl+V or attach one with +. The
+      drawn or changed and press Enter (Shift+Enter starts a new line); paste a picture with
+      Ctrl+V or attach one with +. It can also add pages, move them and file them in folders. The
       Assistant works on the page named under the chat ("Works on and looks at"), and a picture
       of that page goes with every message. Its steps show as they run, and when it is done the
       line under the answer gives the model, the time and an <b>Undo</b> that takes back the
@@ -278,6 +279,9 @@
       Protocol</a> server. Every Vellum Draw command is a tool, so an assistant can do anything the
       menus can. With the Vellum Draw window open, the assistant draws in it and you watch;
       without a window it works in the background and saves or exports files.</p>
+    <p>To bring shapes over from Visio, Word or PowerPoint, have the assistant copy them there and
+      paste them with <code>edit_paste</code>: they arrive as editable shapes, as with Ctrl+V,
+      groups with their turns, flips and text.</p>
 
     <h3>Claude Code</h3>
 <pre class="code">claude mcp add vellum -- "%LOCALAPPDATA%\Programs\Vellum\vellum-mcp.exe"</pre>
