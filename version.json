@@ -1,12 +1,13 @@
 {
-  "version": "0.3.12",
+  "version": "0.3.13",
   "date": "3 Dec 2026",
-  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.3.12/VellumDraw-Setup.exe",
-  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.3.12",
+  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.3.13/VellumDraw-Setup.exe",
+  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.3.13",
   "changes": [
+    "Fix: On the Mac, Thai text typed after ำ in the Assistant keeps every letter.",
     "Fix: Shift+Enter starts a new line in the Assistant instead of sending.",
     "Fix: The Assistant's message box and Send button stay inside a narrow pane.",
     "New: The Assistant can add pages, move them and file them in folders.",
-    "MCP: edit_paste brings shapes copied in Visio, Word or PowerPoint in as editable shapes, groups included."
+    "MCP: edit_paste brings shapes copied in Word, PowerPoint and other drawing apps in as editable shapes, groups included."
   ]
 }
