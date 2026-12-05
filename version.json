@@ -1,13 +1,13 @@
 {
-  "version": "0.3.13",
-  "date": "3 Dec 2026",
-  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.3.13/VellumDraw-Setup.exe",
-  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.3.13",
+  "version": "0.4.0",
+  "date": "6 Dec 2026",
+  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.4.0/VellumDraw-Setup.exe",
+  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.4.0",
   "changes": [
-    "Fix: On the Mac, Thai text typed after ำ in the Assistant keeps every letter.",
-    "Fix: Shift+Enter starts a new line in the Assistant instead of sending.",
-    "Fix: The Assistant's message box and Send button stay inside a narrow pane.",
-    "New: The Assistant can add pages, move them and file them in folders.",
-    "MCP: edit_paste brings shapes copied in Word, PowerPoint and other drawing apps in as editable shapes, groups included."
+    "New: KhianKrub Style A icons — 114 multi-tone SVG icons calibrated for light, dark, and Cobalt Blueprint surfaces.",
+    "New: Cobalt Blueprint tab bar & 74px ribbon — compact ribbon overhaul with an always-available Copy EMF, Editable in Office, and Export cluster in the top right.",
+    "New: 4-tier light & dark theme — calibrated drafting-table surfaces with WCAG AA text contrast, semantic panel accent stripes, and dark-mode engineering stencils.",
+    "New: Nature, IEEE & 16:9 Widescreen presets — fixed journal and slide formats keep Auto Size off so figures hold their exact width.",
+    "Fix: Unified Properties Pin Position, cleaner Quick Styles hitboxes, Esc to cancel Crop, and Equation/Canvas polish."
   ]
 }
