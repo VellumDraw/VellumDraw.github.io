@@ -1,4 +1,4 @@
-// KhianKrub Style A 24x24 multi-tone SVG icon renderer + interactive 0.4.0 UI controls.
+// 24x24 multi-tone SVG icon renderer + interactive 0.4.0 UI controls.
 (function () {
   var PALETTES = {
     light: {

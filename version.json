@@ -4,7 +4,7 @@
   "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.4.0/VellumDraw-Setup.exe",
   "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.4.0",
   "changes": [
-    "New: KhianKrub Style A icons — 114 multi-tone SVG icons calibrated for light, dark, and Cobalt Blueprint surfaces.",
+    "New: Redrawn icons — 114 multi-tone SVG icons calibrated for light, dark, and Cobalt Blueprint surfaces.",
     "New: Cobalt Blueprint tab bar & 74px ribbon — compact ribbon overhaul with an always-available Copy EMF, Editable in Office, and Export cluster in the top right.",
     "New: 4-tier light & dark theme — calibrated drafting-table surfaces with WCAG AA text contrast, semantic panel accent stripes, and dark-mode engineering stencils.",
     "New: Nature, IEEE & 16:9 Widescreen presets — fixed journal and slide formats keep Auto Size off so figures hold their exact width.",

@@ -1579,3 +1579,10 @@ footer .foot-links {
     padding: 52px 0;
   }
 }
+
+/* The hero's real screenshot follows the page theme */
+.hero-shot { padding: 0; }
+.hero-shot img { display: block; width: 100%; height: auto; }
+.hero-shot .shot-dark { display: none; }
+:root[data-theme="dark"] .hero-shot .shot-light { display: none; }
+:root[data-theme="dark"] .hero-shot .shot-dark { display: block; }

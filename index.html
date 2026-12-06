@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -69,108 +69,11 @@
         <p class="hero-note">Free for any use, including commercial · 17 MB executable · updates itself</p>
       </div>
 
-      <!-- Interactive 0.4.0 Cobalt Blueprint Toolbar + Existing Example Figure -->
-      <div class="app-window" aria-label="Vellum Draw 0.4.0 interactive ribbon preview">
-        <div class="cobalt-bar">
-          <div class="cobalt-tabs" role="tablist" aria-label="Ribbon tabs">
-            <span class="cobalt-file">File</span>
-            <button type="button" class="rtab-btn is-active" data-rtab="Home" role="tab" aria-selected="true">Home</button>
-            <button type="button" class="rtab-btn" data-rtab="Insert" role="tab" aria-selected="false">Insert</button>
-            <button type="button" class="rtab-btn" data-rtab="Design" role="tab" aria-selected="false">Design</button>
-            <button type="button" class="rtab-btn" data-rtab="Arrange" role="tab" aria-selected="false">Arrange</button>
-            <button type="button" class="rtab-btn" data-rtab="View" role="tab" aria-selected="false">View</button>
-          </div>
-
-          <div class="cobalt-cluster">
-            <span class="cluster-pill is-teal">
-              <span class="cluster-ico" data-icon="CopyEmf" data-palette="onTeal" aria-hidden="true"></span>
-              <span>Copy EMF</span>
-            </span>
-            <span class="cluster-pill">
-              <span class="cluster-ico" data-icon="OfficeEditable" data-palette="onCobalt" aria-hidden="true"></span>
-              <span>Editable</span>
-            </span>
-            <span class="cluster-pill">
-              <span class="cluster-ico" data-icon="Export" data-palette="onCobalt" aria-hidden="true"></span>
-              <span>Export</span>
-            </span>
-            <span class="cluster-pill">
-              <span class="cluster-ico" data-icon="Help" data-palette="onCobalt" aria-hidden="true"></span>
-            </span>
-          </div>
-        </div>
-
-        <div class="ribbon-strip">
-          <div id="ribbonContent" class="ribbon-content"></div>
-        </div>
-
-        <div class="workspace-shell">
-          <!-- Left Shapes Pane -->
-          <aside class="pane pane-left stripe-top" style="--stripe-color: var(--pane-shapes);">
-            <div class="pane-hdr">
-              <span class="pane-hdr-title">
-                <span class="ico-inline" data-icon="ShapesPane" data-palette="auto" aria-hidden="true"></span>
-                <span>Shapes · Engineering</span>
-              </span>
-              <span class="pane-meta">16 symbols</span>
-            </div>
-            <div class="stencil-grid">
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Rect" data-palette="auto"></span><span>Footing</span></div>
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Diamond" data-palette="auto"></span><span>Valve</span></div>
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Connector" data-palette="auto"></span><span>Flow</span></div>
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Dimension" data-palette="auto"></span><span>Scale</span></div>
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Equation" data-palette="auto"></span><span>Formula</span></div>
-              <div class="stencil-cell"><span class="ico-inline" data-icon="Callout" data-palette="auto"></span><span>Note</span></div>
-            </div>
-            <div class="pane-foot">
-              <span class="dot-badge"><span class="dot" style="background: var(--pane-project);"></span> Project Explorer</span>
-              <span class="pane-meta">A4</span>
-            </div>
-          </aside>
-
-          <!-- Center Drafting Desk with Existing Sample Drawing -->
-          <div class="desk-stage">
-            <div class="desk-paper">
-              <!-- Note: replace src with a fresh 0.4.0 full-window screenshot once captured if preferred -->
-              <img src="assets/mse-wall-flowchart.png" width="1323" height="1871" alt="An A4 design flow chart for a geogrid-reinforced MSE wall with two illustrations, drawn in Vellum Draw">
-            </div>
-            <p class="desk-caption">Click any Cobalt tab above to inspect the new 74px KhianKrub Style A ribbon icons</p>
-          </div>
-
-          <!-- Right Properties Pane -->
-          <aside class="pane pane-right stripe-top" style="--stripe-color: var(--pane-props);">
-            <div class="pane-hdr">
-              <span class="pane-hdr-title">
-                <span class="ico-inline" data-icon="PropsPane" data-palette="auto" aria-hidden="true"></span>
-                <span>Properties</span>
-              </span>
-              <span class="pane-meta">Pin: Center</span>
-            </div>
-            <div class="prop-list">
-              <div class="prop-row">
-                <span class="prop-lbl">Page</span>
-                <span class="prop-val">A4 portrait</span>
-              </div>
-              <div class="prop-row">
-                <span class="prop-lbl">Scale</span>
-                <span class="prop-val">1:1 (mm)</span>
-              </div>
-              <div class="prop-row">
-                <span class="prop-lbl">Line Jumps</span>
-                <span class="prop-val is-ok">Active</span>
-              </div>
-              <div class="pane-tabs-mini">
-                <span class="pane-tab-chip"><span class="dot" style="background: var(--pane-layers);"></span> Layers</span>
-                <span class="pane-tab-chip"><span class="dot" style="background: var(--pane-assistant);"></span> Assistant</span>
-              </div>
-            </div>
-            <div class="pane-foot">
-              <span class="pane-meta">MCP 127.0.0.1</span>
-              <span class="pane-meta" style="color: var(--ok);">● Ready</span>
-            </div>
-          </aside>
-        </div>
-      </div>
+      <!-- The real 0.4.0 window, in the visitor's theme -->
+      <figure class="app-window hero-shot">
+        <img class="shot-light" src="assets/hero-light.jpg" width="1800" height="1125" alt="Vellum Draw 0.4.0 with the blue ribbon, the Shapes and Project panes, an A4 design flow chart for a geogrid-reinforced MSE wall on the page, and the Properties pane">
+        <img class="shot-dark" src="assets/hero-dark.jpg" width="1800" height="1125" alt="Vellum Draw 0.4.0 in dark mode with the same MSE wall flow chart on the page">
+      </figure>
     </div>
   </section>
 
@@ -179,7 +82,7 @@
     <div class="wrap stats-grid">
       <div>
         <div class="stat-num">114</div>
-        <div class="stat-desc">Multi-tone Style A SVG icons across 4 calibrated surfaces</div>
+        <div class="stat-desc">Redrawn multi-tone icons, tuned for light and dark</div>
       </div>
       <div>
         <div class="stat-num">47</div>
@@ -211,7 +114,7 @@
 
       <div class="bento-grid">
         <div class="card bento-main stripe-top" style="--stripe-color: var(--ink);">
-          <h3>KhianKrub Style A Iconography</h3>
+          <h3>A new icon set</h3>
           <p>Crisp 24×24 outlines with soft translucent semantic fills across 8 calibrated hues. Filter by accent colour:</p>
           <div id="hueFilterBar" class="hue-bar"></div>
           <div id="iconGalleryGrid" class="icon-grid"></div>
@@ -271,7 +174,7 @@
           <p>Press <kbd>Alt+=</kbd> for symbol and template palettes, subject formula tabs, LaTeX source, and a live preview set in Cambria Math. With <strong>Editable in Office</strong> on, equations paste into Word and PowerPoint as native Office equations—and back again.</p>
         </div>
         <figure class="frame">
-          <img src="assets/feature-equation.jpg" width="1600" height="846" loading="lazy" alt="The Equation dialog in Vellum Draw showing symbol palettes, a Soils tab of ready-made formulas and a live preview of the unit-weight equation">
+          <img src="assets/feature-equation.jpg" width="1800" height="1125" loading="lazy" alt="The Equation dialog in Vellum Draw showing symbol palettes, a Soils tab of ready-made formulas and a live preview of the unit-weight equation">
         </figure>
       </div>
 
@@ -282,7 +185,7 @@
           <p>Rulers, dimensions, and Size &amp; Position read in true lengths. Eight geotechnical and material hatches—sand, clay, silt, gravel, rock, peat, concrete, and made ground—render as real vector geometry so they survive EMF, PDF, and <code>.vsdx</code>.</p>
         </div>
         <figure class="frame">
-          <img src="assets/feature-geotech.jpg" width="1600" height="964" loading="lazy" alt="A footing on layered soil drawn at 1:50 in Vellum Draw, with rulers in metres, sand, clay and rock hatches, a water table symbol and dimensions">
+          <img src="assets/feature-geotech.jpg" width="1800" height="1125" loading="lazy" alt="A footing on sand over soft clay and bedrock in Vellum Draw, the page set to 1:50 in metres so the rulers read in metres, with sand, clay and rock hatches, a water table symbol and dimensions">
         </figure>
       </div>
 
@@ -308,7 +211,7 @@
         <article class="card">
           <div class="feature-icon" data-icon="EmfToShapes" data-palette="auto" aria-hidden="true"></div>
           <h3>.vsdx in and out</h3>
-          <p>Open Visio <code>.vsdx</code> drawings (masters, style sheets, groups, arcs, glue, text runs) and save back with connectors still glued.</p>
+          <p>Open <code>.vsdx</code> drawings (masters, style sheets, groups, arcs, glue, text runs) and save back with connectors still glued.</p>
         </article>
 
         <article class="card">
@@ -339,20 +242,20 @@
         <div class="card step-card stripe-top" style="--stripe-color: var(--pane-assistant);">
           <div>
             <span class="step-badge">01 · Paste a picture</span>
-            <h3>Gradation curves in, USCS out.</h3>
+            <h3>An old figure in, editable shapes out.</h3>
           </div>
           <figure class="frame">
-            <img src="assets/assistant-ask.jpg" width="1800" height="1125" loading="lazy" alt="Vellum Draw with the Assistant pane open: a pasted gradation-curve chart and a request to classify three sands by USCS as a flow chart, with the flow chart being drawn on the page">
+            <img src="assets/assistant-ask.jpg" width="1800" height="1125" loading="lazy" alt="Vellum Draw with the Assistant pane open: a pasted picture of a triaxial test flow chart and a request to redraw it as editable shapes with a new Check B-value step, with the shapes appearing on the page">
           </figure>
         </div>
 
         <div class="card step-card stripe-top" style="--stripe-color: var(--pane-layers);">
           <div>
-            <span class="step-badge" style="color: var(--ok);">02 · A minute later</span>
-            <h3>Every check on the page, and the reasons in the chat.</h3>
+            <span class="step-badge" style="color: var(--ok);">02 · Half a minute later</span>
+            <h3>Glued, checked, and explained in the chat.</h3>
           </div>
           <figure class="frame">
-            <img src="assets/assistant-done.jpg" width="1800" height="1125" loading="lazy" alt="The finished USCS classification flow chart for KMUTT, Hostun and Ottawa sands, all SP, with the Assistant's reply explaining each check and an Undo link">
+            <img src="assets/assistant-done.jpg" width="1800" height="1125" loading="lazy" alt="The finished triaxial procedure flow chart with glued connectors and the new Check B-value step, and the Assistant's reply explaining what it drew, with an Undo button">
           </figure>
         </div>
       </div>
@@ -447,7 +350,7 @@
         <div class="card">
           <div class="word-key" style="color: var(--pane-shapes);">Ctrl + E</div>
           <h3>EMF, PDF, SVG, PNG &amp; .vsdx</h3>
-          <p>300–1200 dpi PNG (transparent optional), embedded-font PDF, millimetre SVG, and Visio <code>.vsdx</code>.</p>
+          <p>300–1200 dpi PNG (transparent optional), embedded-font PDF, millimetre SVG, and <code>.vsdx</code>.</p>
         </div>
       </div>
     </div>
