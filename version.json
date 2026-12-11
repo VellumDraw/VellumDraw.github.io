@@ -1,13 +1,13 @@
 {
-  "version": "0.4.0",
-  "date": "6 Dec 2026",
-  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.4.0/VellumDraw-Setup.exe",
-  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.4.0",
+  "version": "0.4.1",
+  "date": "11 Dec 2026",
+  "installer": "https://github.com/VellumDraw/VellumDraw.github.io/releases/download/v0.4.1/VellumDraw-Setup.exe",
+  "notes": "https://github.com/VellumDraw/VellumDraw.github.io/releases/tag/v0.4.1",
   "changes": [
-    "New: Redrawn icons — 114 multi-tone SVG icons calibrated for light, dark, and Cobalt Blueprint surfaces.",
-    "New: Cobalt Blueprint tab bar & 74px ribbon — compact ribbon overhaul with an always-available Copy EMF, Editable in Office, and Export cluster in the top right.",
-    "New: 4-tier light & dark theme — calibrated drafting-table surfaces with WCAG AA text contrast, semantic panel accent stripes, and dark-mode engineering stencils.",
-    "New: Nature, IEEE & 16:9 Widescreen presets — fixed journal and slide formats keep Auto Size off so figures hold their exact width.",
-    "Fix: Unified Properties Pin Position, cleaner Quick Styles hitboxes, Esc to cancel Crop, and Equation/Canvas polish."
+    "New: Duplicate page: right-click a page in the Project pane or on its tab (or Ctrl+D over its row). The copy goes right after it as \"Name (2)\", connectors still glued.",
+    "Fix: Text stays put while you type. Lines no longer spread apart or move down when editing starts, Thai text included.",
+    "Fix: A caret shows where a selection has got to as you drag or press Shift+arrows, and the highlight sits on the letters. The pointer is a text beam over the text.",
+    "New: No toolbar floating over your text. Its buttons are in Home > Font, which now has </> (edit as markup); right-click the text for markup and equations.",
+    "MCP: page_duplicate copies a page with all its shapes."
   ]
 }
