@@ -129,6 +129,10 @@
       order you want, give them a colour, and rename one in place with <kbd>F2</kbd> or a
       double-click. Deleting a folder asks first and says what goes with it. The page tabs under
       the drawing show the pages of the folder you are in.</p>
+    <p><b>Duplicate page</b> (right-click a page in the Project pane or its tab, or
+      <kbd>Ctrl</kbd>+<kbd>D</kbd> with the pointer over its row) copies the page with everything on
+      it, right after the original, as "Name (2)", ready to rename. Connectors stay glued to the
+      copied shapes.</p>
 
     <h2 id="lines">Lines and arrows</h2>
     <p><b>Dashes</b> (Home &gt; Line, or the Properties pane) come from a gallery. <b>New
@@ -171,8 +175,13 @@
     <p><b>Part of a label larger or smaller:</b> select it while editing and press
       <kbd>Ctrl</kbd>+<kbd>]</kbd> or <kbd>Ctrl</kbd>+<kbd>[</kbd>
       (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&gt;</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>&lt;</kbd>
-      from the next version), or use A⁺ and A⁻ on the text toolbar. It is kept as <code>\scalebox{1.2}{…}</code>, which also works in
+      from the next version), or use A⁺ and A⁻ in Home &gt; Font. It is kept as <code>\scalebox{1.2}{…}</code>, which also works in
       equations.</p>
+    <p><b>While you type in a shape</b> the text stays where the page draws it, and nothing floats
+      over the drawing: bold, italic, sub- and superscript, sizes and <code>&lt;/&gt;</code> (edit as
+      markup) are in Home &gt; Font and act on the selected characters. Right-click the text for
+      Edit as markup and Insert equation. A caret marks where a selection has got to as you drag or
+      press <kbd>Shift</kbd>+arrows.</p>
     <p><b>Equations:</b> Insert &gt; Equation (<kbd>Alt</kbd>+<kbd>=</kbd>) opens the
       equation editor, with symbol palettes, templates, ready-made formulas by subject and the
       LaTeX source. Double-click an equation to edit it again.</p>
@@ -204,7 +213,7 @@
       <tr><td>R, O, T</td><td>Rectangle, ellipse, text</td></tr>
       <tr><td>L, P, C, D</td><td>Line (Shift = 45°), polyline (Enter ends), connector, dimension</td></tr>
       <tr><td>Ctrl+C, Ctrl+Shift+C</td><td>Copy selection / whole drawing</td></tr>
-      <tr><td>Ctrl+V, Ctrl+X, Ctrl+D, Del</td><td>Paste, cut, duplicate, delete</td></tr>
+      <tr><td>Ctrl+V, Ctrl+X, Ctrl+D, Del</td><td>Paste, cut, duplicate, delete (Ctrl+D over a page in the Project pane: duplicate the page)</td></tr>
       <tr><td>Ctrl+G, Ctrl+Shift+G</td><td>Group, ungroup</td></tr>
       <tr><td>Ctrl+R, Ctrl+H, Ctrl+J</td><td>Rotate right 90°, flip horizontally, flip vertically</td></tr>
       <tr><td>Arrows, Shift+arrows</td><td>Nudge 1 mm, 0.1 mm</td></tr>
